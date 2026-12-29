@@ -6,3 +6,6 @@ ollama
 openai
 python-dotenv
 pytest
+
+pytesseract
+Pillow

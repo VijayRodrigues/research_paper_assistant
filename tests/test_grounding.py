@@ -67,3 +67,6 @@ def test_partially_supported_transformer_question_remains_relevant():
     sources=hit('The Transformer uses attention and an encoder-decoder structure.')
     evidence=assess_evidence('Compare Transformer with BERT',sources)
     assert evidence['relevant'] is True and 'BERT' in evidence['missing_terms']
+
+def test_instruction_word_give_is_not_a_missing_concept():
+    assert 'Give' not in requested_terms('Give a detailed explanation of BERT')
