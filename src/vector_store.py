@@ -1,3 +1,9 @@
+import sys
+try:
+    import pysqlite3
+    sys.modules['sqlite3'] = pysqlite3
+except ImportError:
+    pass
 import chromadb
 class VectorStore:
     def __init__(self,path): self.collection=chromadb.PersistentClient(path=path).get_or_create_collection('research_papers',metadata={'hnsw:space':'cosine'})
