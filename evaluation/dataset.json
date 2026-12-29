@@ -1,0 +1,7 @@
+[
+ {"id":"single_1","question":"What is the main research objective?","relevant_chunks":[],"k":5,"type":"single-document"},
+ {"id":"multi_1","question":"How do the selected papers differ in methodology?","relevant_chunks":[],"k":5,"type":"multi-document"},
+ {"id":"page_1","question":"What finding is reported on page 2?","relevant_chunks":[],"k":5,"type":"page-specific"},
+ {"id":"insufficient_1","question":"What does the paper say about an unrelated topic?","relevant_chunks":[],"k":5,"type":"insufficient-evidence"},
+ {"id":"similar_1","question":"Compare the papers' findings despite similar terminology.","relevant_chunks":[],"k":5,"type":"similar-terminology"}
+]
