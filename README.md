@@ -14,3 +14,6 @@ streamlit run app.py
 Install Ollama and run `ollama pull llama3.2:3b`. For OpenAI set `LLM_PROVIDER=openai` and `OPENAI_API_KEY` in `.env`. Scanned PDFs are reported as requiring OCR. External providers should be mocked in tests.
 
 Evaluation should report Precision@K, Recall@K, MRR, and manual faithfulness/citation review. Sample papers should be obtained by the user from permissively licensed arXiv sources and placed in `data/sample_papers`.
+
+## Streaming and Ollama
+Answers stream token-by-token from Ollama or OpenAI into the chat placeholder. Streamlit status messages cover retrieval, context preparation, and generation; the submitted question is processed once per rerun and chat history is updated only after completion. Ollama uses llama3.1:8b, keep_alive=10m, and a 4096-token context option to reduce reloads and oversized prompts. If Ollama is unavailable or the model is missing, the UI reports the provider error and the next rerun can retry.
